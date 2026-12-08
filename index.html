@@ -335,7 +335,7 @@
     <div class="s5 text-center px-6 max-w-xl w-full">
       <img src="assets/prudo-happy-8.png" alt="Prudo" class="w-20 md:w-24 h-auto mx-auto mb-6" />
       <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">Thinking about your goal can only get you so far.</h2>
-      <p class="mt-4 text-white/65 max-w-md mx-auto">Join the waitlist and get Prudo 3 days before everyone else.</p>
+      <p class="mt-4 text-white/65 max-w-md mx-auto">Join the waitlist and get 33% off the annual plan when Prudo launches.</p>
       <form class="wl-form mt-10 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" novalidate>
         <input type="email" name="email" required autocomplete="email" placeholder="Your email"
                class="wl-input flex-1 px-5 py-4 rounded-full bg-white/[0.04] border border-white/10 text-white placeholder-white/30 text-base" />
@@ -375,7 +375,7 @@
         });
         if (res.ok || res.status === 409) { // 409 = already on the list
           form.style.display = 'none';
-          msg.textContent = 'You\'re on the list. We\'ll email you when Prudo is ready.';
+          msg.textContent = 'You\'re on the list. We\'ll email you your 33% off when Prudo launches.';
           msg.className = 'wl-msg mt-4 text-base min-h-[20px] text-prudoLight';
           return;
         }
