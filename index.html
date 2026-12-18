@@ -8,10 +8,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js" integrity="sha384-RVPQwTb0fPz9kI8s5GwAq1Qioto9fnEQt1aKGSQSm8xV6+DIdBSgcCShoHqfKnhv" crossorigin="anonymous"></script>
 <script>
   tailwind.config = {
     theme: {
@@ -332,10 +332,10 @@
   <!-- SECTION 5: WAITLIST -->
   <section class="section grain" id="sec-5">
     <div class="aurora"></div>
-    <div class="s5 text-center px-6 max-w-xl w-full">
+    <div id="waitlist" class="s5 text-center px-6 max-w-xl w-full">
       <img src="assets/prudo-happy-8.png" alt="Prudo" class="w-20 md:w-24 h-auto mx-auto mb-6" />
       <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">Thinking about your goal can only get you so far.</h2>
-      <p class="mt-4 text-white/65 max-w-md mx-auto">Join the waitlist and get 33% off the annual plan when Prudo launches.</p>
+      <p class="mt-4 text-white/65 max-w-md mx-auto">Join the waitlist and get 33% off the annual plan when Prudo launches.<br/><span class="text-xs text-white/40">First year only. Claim it within 30 days of launch.</span></p>
       <form class="wl-form mt-10 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" novalidate>
         <input type="email" name="email" required autocomplete="email" placeholder="Your email"
                class="wl-input flex-1 px-5 py-4 rounded-full bg-white/[0.04] border border-white/10 text-white placeholder-white/30 text-base" />
@@ -344,7 +344,7 @@
         </button>
       </form>
       <p class="wl-msg mt-4 text-sm min-h-[20px]"></p>
-      <p class="mt-2 text-xs text-white/35">By joining, you agree to get emails from Prudo (ACCOD INC.) about its launch. Unsubscribe anytime. <a href="privacy.html" class="underline underline-offset-2 hover:text-white/70">Privacy notice</a></p>
+      <p class="mt-2 text-xs text-white/35">By joining, you agree to get emails from Prudo (ACCOD INC.) about its launch. Unsubscribe anytime. <a href="waitlist-privacy.html" class="underline underline-offset-2 hover:text-white/70">Privacy notice</a></p>
     </div>
   </section>
 
@@ -444,6 +444,9 @@
   }
 
   let currentIndex = 0;
+
+  // Direct waitlist link: prudo.app/#waitlist (or ?ref=x#waitlist) opens on the sign-up section.
+  if (location.hash === '#waitlist') window.addEventListener('load', () => setTimeout(() => goTo(4), 300));
   let wheelTimeout;
   const isSnapEnabled = () => window.matchMedia('(min-width: 768px)').matches;
   window.addEventListener('wheel', (e) => {
