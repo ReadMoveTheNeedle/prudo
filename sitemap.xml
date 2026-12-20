@@ -28,4 +28,19 @@
     <priority>0.6</priority>
   </url>
 
+  <!-- SUPPORT (required by Apple) -->
+  <url>
+    <loc>https://prudo.app/support</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://prudo.app/soutien</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
 </urlset>
