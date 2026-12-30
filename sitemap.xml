@@ -15,7 +15,7 @@
   <!-- HOME — main marketing page -->
   <url>
     <loc>https://prudo.app/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -23,7 +23,7 @@
   <!-- ABOUT US -->
   <url>
     <loc>https://prudo.app/about.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Prudo · Set your goal. Prudo will help you show up until it's done.</title>
 <meta name="description" content="Prudo takes your goal and applies all the productivity systems you need to actually achieve it: weekly hours, milestones, time blocks and priorities." />
+<meta name="apple-itunes-app" content="app-id=6847859506" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Prudo" />
+<meta property="og:url" content="https://prudo.app/" />
+<meta property="og:title" content="Prudo: set a goal. Prudo will keep you productive until it's done." />
+<meta property="og:description" content="Plan your time blocks, know your next task and watch your hours add up. 2 weeks free on iPhone and Android." />
+<meta property="og:image" content="https://prudo.app/prudo-share.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prudo on a phone, with the words: Set your goal. Work on it every week." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="canonical" href="https://prudo.app/" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -113,8 +127,8 @@
     <nav class="flex items-center gap-4 md:gap-8 text-xs md:text-sm">
       <a href="index.html" class="whitespace-nowrap text-white/90 hover:text-white transition-colors duration-300">Home</a>
       <a href="about.html" class="whitespace-nowrap text-white/55 hover:text-white transition-colors duration-300">About Us</a>
-      <a href="#sec-5" id="nav-waitlist" class="whitespace-nowrap px-2.5 py-1.5 md:px-4 md:py-2 rounded-full bg-prudo hover:bg-prudoLight text-white text-[11px] md:text-sm font-medium transition-all duration-300 shadow-[0_0_20px_rgba(124,58,237,0.35)] hover:shadow-[0_0_30px_rgba(124,58,237,0.55)]">
-        Join Waitlist
+      <a href="#sec-5" id="nav-get" class="whitespace-nowrap px-2.5 py-1.5 md:px-4 md:py-2 rounded-full bg-prudo hover:bg-prudoLight text-white text-[11px] md:text-sm font-medium transition-all duration-300 shadow-[0_0_20px_rgba(124,58,237,0.35)] hover:shadow-[0_0_30px_rgba(124,58,237,0.55)]">
+        Get Prudo
       </a>
     </nav>
   </div>
@@ -129,7 +143,7 @@
       <div class="hero-text">
         <div class="inline-flex items-center gap-2 mb-7 px-3 py-1 rounded-full glass-border bg-white/[0.03] text-xs text-prudoLight">
           <span class="w-1.5 h-1.5 rounded-full bg-prudo pulse-dot"></span>
-          Coming soon
+          Now on iPhone and Android
         </div>
         <h1 class="text-4xl md:text-6xl font-semibold leading-[1.06] tracking-tight">
           Set your goal.<br/>
@@ -138,7 +152,11 @@
         <p class="mt-7 text-lg text-white/70 max-w-md leading-relaxed">
           Prudo takes your goal and applies all the productivity systems you need to actually achieve it.
         </p>
-        <button id="cta-scroll" class="mt-11 group flex items-center gap-2 px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/10 glass-border transition-all duration-500 text-sm font-bold tracking-tight">
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="https://apps.apple.com/app/id6847859506" class="px-6 py-3.5 rounded-full bg-prudo hover:bg-prudoLight transition-all duration-500 text-sm md:text-base font-medium shadow-[0_0_30px_rgba(124,58,237,0.4)] hover:shadow-[0_0_45px_rgba(124,58,237,0.6)] whitespace-nowrap text-center">Get it for iPhone</a>
+          <a href="https://play.google.com/store/apps/details?id=com.accod.prudo" class="px-6 py-3.5 rounded-full bg-prudo hover:bg-prudoLight transition-all duration-500 text-sm md:text-base font-medium shadow-[0_0_30px_rgba(124,58,237,0.4)] hover:shadow-[0_0_45px_rgba(124,58,237,0.6)] whitespace-nowrap text-center">Get it for Android</a>
+        </div>
+        <button id="cta-scroll" class="mt-5 group flex items-center gap-2 px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/10 glass-border transition-all duration-500 text-sm font-bold tracking-tight">
           See how it works
           <span class="inline-block transition-transform duration-500 group-hover:translate-y-1">↓</span>
         </button>
@@ -331,65 +349,23 @@
     </div>
   </section>
 
-  <!-- SECTION 5: WAITLIST -->
+  <!-- SECTION 5: GET PRUDO -->
   <section class="section grain" id="sec-5">
     <div class="aurora"></div>
-    <div id="waitlist" class="s5 text-center px-6 max-w-xl w-full">
+    <div id="get" class="s5 text-center px-6 max-w-xl w-full">
       <img src="assets/prudo-happy-8.png" alt="Prudo" class="w-20 md:w-24 h-auto mx-auto mb-6" />
       <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">Thinking about your goal can only get you so far.</h2>
-      <p class="mt-4 text-white/65 max-w-md mx-auto">Join the waitlist and get 33% off the annual plan when Prudo launches.<br/><span class="text-xs text-white/40">First year only. Claim it within 30 days of launch.</span></p>
-      <form class="wl-form mt-10 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" novalidate>
-        <input type="email" name="email" required autocomplete="email" placeholder="Your email"
-               class="wl-input flex-1 px-5 py-4 rounded-full bg-white/[0.04] border border-white/10 text-white placeholder-white/30 text-base" />
-        <button type="submit" class="px-8 py-4 rounded-full bg-prudo hover:bg-prudoLight transition-all duration-500 text-base font-medium shadow-[0_0_30px_rgba(124,58,237,0.4)] hover:shadow-[0_0_45px_rgba(124,58,237,0.6)] whitespace-nowrap">
-          Join the Waitlist
-        </button>
-      </form>
-      <p class="wl-msg mt-4 text-sm min-h-[20px]"></p>
-      <p class="mt-2 text-xs text-white/35">By joining, you agree to get emails from Prudo (ACCOD INC.) about its launch. Unsubscribe anytime. <a href="waitlist-privacy.html" class="underline underline-offset-2 hover:text-white/70">Privacy notice</a></p>
+      <p class="mt-4 text-white/65 max-w-md mx-auto">Start with 2 weeks free.<br/><span class="text-xs text-white/50">Then $29.99 a year or $7.99 a month (USD). Cancel anytime.</span></p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center max-w-md mx-auto">
+          <a href="https://apps.apple.com/app/id6847859506" class="px-6 py-3.5 rounded-full bg-prudo hover:bg-prudoLight transition-all duration-500 text-sm md:text-base font-medium shadow-[0_0_30px_rgba(124,58,237,0.4)] hover:shadow-[0_0_45px_rgba(124,58,237,0.6)] whitespace-nowrap text-center">Get it for iPhone</a>
+          <a href="https://play.google.com/store/apps/details?id=com.accod.prudo" class="px-6 py-3.5 rounded-full bg-prudo hover:bg-prudoLight transition-all duration-500 text-sm md:text-base font-medium shadow-[0_0_30px_rgba(124,58,237,0.4)] hover:shadow-[0_0_45px_rgba(124,58,237,0.6)] whitespace-nowrap text-center">Get it for Android</a>
+        </div>
     </div>
   </section>
 
 </main>
 
 <script>
-  // Waitlist: emails go straight into the Supabase table `waitlist` (insert only).
-  const WL_URL = 'https://xrpjqptjmnfbggfxjfin.supabase.co/rest/v1/waitlist';
-  const WL_KEY = 'sb_publishable_jS5L2Pm-BcaAlCrl0XUhig_1Kk4JmI1';
-  document.querySelectorAll('.wl-form').forEach((form) => {
-    const msg = form.parentElement.querySelector('.wl-msg');
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const email = form.email.value.trim().toLowerCase();
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-        msg.textContent = 'That email doesn\'t look right.';
-        msg.className = 'wl-msg mt-4 text-sm min-h-[20px] text-red-300';
-        return;
-      }
-      const btn = form.querySelector('button');
-      btn.disabled = true; btn.style.opacity = '0.6';
-      try {
-        const params = new URLSearchParams(location.search);
-        const res = await fetch(WL_URL, {
-          method: 'POST',
-          headers: { apikey: WL_KEY, Authorization: 'Bearer ' + WL_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-          body: JSON.stringify({ email, source: params.get('ref') || 'website' }),
-        });
-        if (res.ok || res.status === 409) { // 409 = already on the list
-          form.style.display = 'none';
-          msg.textContent = 'You\'re on the list. We\'ll email you your 33% off when Prudo launches.';
-          msg.className = 'wl-msg mt-4 text-base min-h-[20px] text-prudoLight';
-          return;
-        }
-        throw new Error(res.status);
-      } catch (err) {
-        msg.textContent = 'Something went wrong. Please try again.';
-        msg.className = 'wl-msg mt-4 text-sm min-h-[20px] text-red-300';
-      }
-      btn.disabled = false; btn.style.opacity = '1';
-    });
-  });
-
   gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
   // Hero entrance
@@ -400,7 +376,7 @@
     .to('.hero-visual', { opacity: 1, y: 0, scale: 1, duration: 1.2 }, 0.3);
 
   document.getElementById('cta-scroll').addEventListener('click', () => goTo(1));
-  document.getElementById('nav-waitlist').addEventListener('click', (e) => { e.preventDefault(); goTo(4); });
+  document.getElementById('nav-get').addEventListener('click', (e) => { e.preventDefault(); goTo(4); });
   document.querySelectorAll('.continue-btn').forEach((btn) => {
     btn.addEventListener('click', () => goTo(parseInt(btn.dataset.next, 10)));
   });
@@ -447,8 +423,8 @@
 
   let currentIndex = 0;
 
-  // Direct waitlist link: prudo.app/#waitlist (or ?ref=x#waitlist) opens on the sign-up section.
-  if (location.hash === '#waitlist') window.addEventListener('load', () => setTimeout(() => goTo(4), 300));
+  // prudo.app/#get opens on the download section (old #waitlist links too).
+  if (['#get', '#waitlist'].includes(location.hash)) window.addEventListener('load', () => setTimeout(() => goTo(4), 300));
   let wheelTimeout;
   const isSnapEnabled = () => window.matchMedia('(min-width: 768px)').matches;
   window.addEventListener('wheel', (e) => {
